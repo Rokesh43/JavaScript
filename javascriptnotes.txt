@@ -1,0 +1,166 @@
+var						                     let 				                             const
+----------------------------------		-------------------------------------	        ---------------------
+1.redeclaration is possible  			    redeclaration is not possible		             not possible
+
+2.reinitialization is possible			    reinitialization is possible		            not possible
+
+3.while declaring initialization is not     while declaring initialization is not	        compulsory
+ compulsory						             compulsory 
+
+4.var will not follow block scope          follows all the three scope                      follows all the three scope
+
+
+Datatypes
+------------------------
+It is use to define which kind of data is stored in the variable.
+
+                                    Datatype
+            ---------------------------------------------------
+            |                                                  |
+primitive Datatypes                                   Non-Primitive datatype
+-----------------------                               -------------------------------
+    number                                                 Array
+    boolean                                                object
+    string                                                 function
+    undefined                                               
+    null
+    bigint
+    symbol()
+
+1.number
+--------------
+In number datatype we can store decimal as well as non decimal number.
+note:
+typeof operator is used to know the data of any variable.
+eg:
+  let a=10;
+  let b=20.5;
+  console.log(typeof a); //number
+  console.log(typeof b); //number
+
+Number.parseInt()
+------------------
+    This Method is use to convert anything into integer value.
+    eg.
+        let num4=Number.parseInt(40.7);
+        console.log(num4); //40
+
+        let num5=Number.parseInt("50");
+        console.log(num5);//50
+        console.log(typeof num5); //number
+
+        let num6=Number.parseInt("abcd");
+        console.log(num6);//NaN
+        console.log(typeof num6);
+
+        let a=Number.parseInt("20ab");
+        console.log(a);//20
+
+        let b=Number.parseInt("ab20");
+        console.log(b);//NaN
+
+2.boolean
+-------------------------
+  it can take true/false
+
+  eg:
+    let isOdd=true;
+    console.log(isOdd);//true
+    console.log(typeof isOdd);//boolean
+
+3.string
+--------------------------
+string is combination of single or multiple character.
+
+in javascript we can enclose the string by "",'',``.
+
+eg. 
+    let str1="good morning everyone";
+    let str1="good morning everyone";
+    console.log(str1);
+    console.log(typeof str1);
+
+    let str2='Good evening everyone';
+    console.log(str2);
+    console.log(typeof str2);
+
+    let str3=`Good night everyone`;//backtick
+    console.log(str3);
+    console.log(typeof str3);
+
+4.undefined
+--------------------------------
+variable declared but not initialized is called as undefined
+
+eg.
+    let id;
+    console.log(id); //undefined
+    console.log(typeof id); //undefined
+
+5.null
+---------------------------------
+null is used to store as nothing in variable.
+
+it behaves as value what we are store in the variable.
+
+typeof null is object.
+
+eg. 
+    let salary=null;
+
+    console.log(salary);//null
+    console.log(typeof salary);//object
+
+6.bigint
+-------------------------
+it is used to store big integer value in any variable;
+bigint number suffix will be n.
+
+
+eg.
+    let largenumber=2n;
+    console.log(largenumber);//2n
+    console.log(typeof largenumber);//bigint
+<!-----------------------Hoisting----------------------------!>
+    moving the declaration top of the respective scope is know as hoisting.
+    types :
+        1.Variable hoisting
+        2.function hoisting
+
+<!--------------- Variable Hoisting-----------------!>
+
+1.by using var keyword
+    Declaration goes to top of the scope and value initialised as undefined till actual
+    initialization.thats why if we try to acces before actual initialization we will get undefined.
+
+2.by using let and const keyword
+    declaration goes to top of the scope and value will not be assigned till actual initialization.
+    If we try to access before actual initialization we will get reference error due to TD7.
+
+    (or)
+    
+    If we have declared any variable by using var keyword.
+    and we are trying to access that before it declaration ,output will be undefined.
+    Because that declaration part will moving to the top.
+    this is called variable hoisting.
+
+    eg. 
+        console.log(a);  //undefined
+
+        var a=20;
+
+<!------------------What is the D/B == and ===-----------------------!>
+
+    == will check only the value.
+    === it will check value with datatype.
+
+    eg.
+        console.log("20"==20);  //true
+        console.log("20"===20); //false
+
+
+function
+------------------------
+        function is set of instruction to perform particular task .
+
+

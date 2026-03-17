@@ -1,0 +1,61 @@
+/* body{
+    background-color: brown;
+}
+
+@media (max-width:500px){
+    body{
+        background-color: green;
+    }
+}
+
+@media(min-width:501px) and (max-width:1000px){
+    body{
+        background-color: blue;
+    }
+} */
+
+
+/* div{
+    display: flex;
+    gap: 20px;
+    background-color: aqua;
+}
+
+@media (min-width:501px) and (max-width:900px){
+    div{
+        background-color: red;
+        justify-content: center;
+        align-items: center;
+      
+    }
+    div>h1{
+        color: white;
+    }
+}
+@media (max-width:500px){
+    div{
+        background-color: green;
+        justify-content: end;
+        
+
+    }
+} */
+
+p{
+    font-size: 2rem;
+}
+
+h1{
+    font-size: 1rem;
+}
+
+
+html{
+    font-size: 30px;
+}
+
+@media (max-width:500px){
+    html{
+        font-size: 15px;
+    }
+}

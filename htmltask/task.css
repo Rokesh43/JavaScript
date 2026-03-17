@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 40% 20% 40%;
+    grid-template-rows: 400px 400px 400px;
+}
+
+.sec1{
+    background-image: url(./pic01.jpg);
+    
+
+
+}
+.sec1>article{
+    background-color: #66b0cbc2;
+    height: 100%;
+    transition: 1s;
+   
+}
+article>div{
+    width: 300px;
+    height: 100%;
+     color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    padding: 50px;
+}
+.sec1>article:hover{
+    background-color: transparent;
+}
+.sec2{
+    grid-column: span 2;
+    background-image: url(./pic02.jpg);
+
+}
+.sec2>article{
+    background-color: #8078b5b7;
+    height: 100%;
+    transition: 1s;
+}
+.sec2>article:hover{
+    background-color: transparent;
+}
+.sec3{
+    grid-column: span 2;
+    background-image: url(./pic03.jpg);
+
+}
+.sec3>article{
+    background-color: #e5928ab4;
+    height: 100%;
+    transition: 1s;
+}
+.sec3>article:hover{
+    background-color: transparent;
+}
+.sec4{
+    background-image: url(./pic04.jpg);
+
+}
+.sec4>article{
+    background-color: #cda27dcd;
+    height: 100%;
+    transition: 1s;
+
+}
+.sec4>article:hover{
+    background-color: transparent;
+}
+.sec5{
+    background-image: url(./pic05.jpg);
+
+}
+.sec5>article{
+    background-color: #7f99d0c9;
+    height: 100%;
+    transition: 1s;
+    
+}
+.sec5>article:hover{
+    background-color: transparent;
+}
+.sec6{
+    grid-column: span 2;
+    background-image: url(./pic06.jpg);
+
+}
+.sec6>article{
+    background-color: #7aaf95ce;
+    height: 100%;
+    transition: 1s;
+  
+}
+.sec6>article:hover{
+    background-color: transparent;
+}
